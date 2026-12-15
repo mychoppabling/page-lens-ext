@@ -1,0 +1,14 @@
+body {
+  width: 340px;
+  font-family: Arial, sans-serif;
+  font-size: 13px;
+  margin: 0;
+  padding: 12px;
+}
+h1 { font-size: 16px; margin: 0 0 8px; }
+h2 { font-size: 14px; margin: 12px 0 6px; }
+.status { color: #b91c1c; min-height: 18px; }
+button { margin: 4px 0; cursor: pointer; }
+label { display: block; margin: 4px 0; }
+#notesList { list-style: none; padding: 0; }
+#notesList li { padding: 6px 0; border-bottom: 1px solid #eee; }

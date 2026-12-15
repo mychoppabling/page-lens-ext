@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <header>
+    <h1>Page Lens</h1>
+  </header>
+
+  <div id="status" class="status"></div>
+
+  <section id="statsSection" hidden>
+    <h2>Статистика страницы</h2>
+    <div id="statsBox"></div>
+    <button id="toggleWidgetBtn">Показать / Скрыть виджет</button>
+    <label><input type="checkbox" id="headingsCheckbox" /> Подсветить заголовки</label>
+    <label><input type="checkbox" id="imagesCheckbox" /> Подсветить img без alt</label>
+  </section>
+
+  <section>
+    <h2>Сохранённые заметки</h2>
+    <ul id="notesList"></ul>
+  </section>
+
+  <script type="module" src="popup.js"></script>
+</body>
+</html>
